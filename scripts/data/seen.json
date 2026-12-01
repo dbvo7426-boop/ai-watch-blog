@@ -1747,7 +1747,10 @@
     "https://openai.com/index/searching-for-distant-planets-with-astra",
     "https://openai.com/business/customer-stories/intentful-dots",
     "https://openai.com/business/customer-stories/ifood",
-    "https://openai.com/business/customer-stories/clay-plugins-openai"
+    "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "https://openai.com/business/customer-stories/smart-biz-it-dots"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1864,7 +1867,9 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
     "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
+    "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2058,7 +2063,9 @@
     "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
     "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot",
     "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
-    "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization"
+    "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
