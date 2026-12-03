@@ -1,14 +1,29 @@
 ---
-title: "More predictable notifications on GitHub.com"
-description: "<p>Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscription"
+title: "GitHub.comの通知が2026年12月1日から予測しやすく変更"
+description: "1週間かけて、GitHub.comの購読、チームメンション、通知理由の扱いが変わる。対応は不要。"
 pubDate: 2026-11-24
 category: copilot
 type: news
-tags: []
+tags: [GitHub, 通知, GitHub.com]
 source: https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/
-draft: true
+draft: false
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+GitHubは、購読の挙動をより予測しやすくするため、2026年12月1日から1週間かけてGitHub.comの通知を移行すると発表しました。ユーザー側の対応は不要です。GitHub Enterprise Serverは対象外です。
 
-一次情報: https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/
+**変更内容**
+
+- **通常の操作では再購読されなくなります。** 手動で購読解除した後は、コメント、レビュー送信、スレッドの状態変更、マージキューの動作があっても解除されたままになります。メンション、アサイン、レビュー依頼は引き続き再購読の対象です。
+- **チームメンションは現在のメンバーシップに従います。** メンションの削除やチームからの脱退で、そのメンションによる今後の通知は止まります。チームに参加すると、すでにそのチームがメンションされているスレッドの今後の動きが通知されます。
+- **メンションを外しても、他の理由による通知は止まりません。** コメントやアサインなど別の理由が残っていれば購読は続きます。
+- **Subscriptionsページには手動購読のみが表示されます。** 作成者、コメント、アサイン、メンション、レビュー依頼による通知は通知受信箱で管理します。
+- **通知理由に固定の優先順位が付きます。** 順序は mention、team mention、assign、review requested、comment、manual、author、state change、subscribed です。issueではassignが最優先です。理由に基づくフィルターや自動化は見直しが必要な場合があります。
+- **メールヘッダーに該当するすべての理由が記載されます。** 例: 「mention」「subscribed」。
+- **セキュリティアドバイザリのチームメンションは**「commented」ではなく「team mention」と表示されます。
+
+**変わらないもの**
+
+通知設定、ウォッチ中のリポジトリ、カスタムのスレッド購読、すでに配信された通知は変更されません。
+
+通知理由に基づくフィルターやメールルールを使っている場合は、移行期間中に動作を確認してください。

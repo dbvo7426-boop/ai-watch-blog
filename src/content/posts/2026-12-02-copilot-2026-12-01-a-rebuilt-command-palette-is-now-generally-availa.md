@@ -1,14 +1,26 @@
 ---
-title: "The GitHub command palette, rebuilt"
-description: "<p>GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in f"
+title: "再構築されたGitHubコマンドパレットが一般提供開始"
+description: "5年間の機能プレビューを経て、キーボード中心の操作とアクセシビリティ改善を備えた新コマンドパレットがすべてのユーザーに提供される。"
 pubDate: 2026-12-01
 category: copilot
 type: news
-tags: []
+tags: [GitHub, コマンドパレット, アクセシビリティ, キーボードショートカット]
 source: https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/
-draft: true
+draft: false
+importance: low
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+GitHubは、コマンドパレットを一から作り直し、5年間の機能プレビューを経て一般提供を開始しました。再構築により、キーボード中心のナビゲーションと検索がすべてのユーザーに提供され、従来版でスクリーンリーダーやキーボードのみでは使いにくかったアクセシビリティ上の問題も修正されています。
 
-一次情報: https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/
+**できること**
+
+- リポジトリ、ユーザー、組織、issue、プルリクエスト、ファイル、プロジェクト、ディスカッション、チームを横断して検索・移動できます。
+- `>` を入力するとコマンドモードに入り、テーマ変更、issueやリポジトリの作成などの操作をキーボードだけで行えます。
+- 結果のURLのコピー、新しいタブで開く操作、検索範囲をリポジトリ・オーナー・GitHub全体に絞る操作ができます。
+- パレットを開くキーボードショートカットをカスタマイズできます。
+
+**開き方**
+
+GitHub.com上のどこからでも、Ctrl+K(Windows/Linux)またはCommand+K(Mac)を押します。
+
+ショートカットのカスタマイズ方法を含むドキュメントはGitHub Docsにあり、質問やフィードバック用のコミュニティディスカッションも用意されています。

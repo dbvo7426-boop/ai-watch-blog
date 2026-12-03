@@ -1,14 +1,26 @@
 ---
-title: "The demand for frontier intelligence"
-description: "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across r"
+title: "OpenAIの調査、企業の最先端推論モデル利用が3.5倍に増加"
+description: "OpenAIの経済研究チームの報告で、4月から11月にかけて、アクティブな業務ユーザー1人あたりの最先端モデルへの週間リクエストが3.5倍になり、技術職が先行していた。"
 pubDate: 2026-12-02
 category: chatgpt
 type: news
-tags: []
+tags: [OpenAI, 経済研究, 推論モデル, GDPval, GPT-6, 企業利用]
 source: https://openai.com/index/the-demand-for-frontier-intelligence
-draft: true
+importance: low
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+OpenAI Economic Researchは、企業が同社の最先端推論モデルをどう使っているかを分析した報告を公表しました。より高性能なAIへの需要がどこで生まれ、能力向上に伴ってどう変わるかを探る狙いです。
 
-一次情報: https://openai.com/index/the-demand-for-frontier-intelligence
+**調査方法**
+
+今年登場した3つのモデルファミリー、4月のGPT-5.5、7月のGPT-5.6、9月上旬のGPT-6の前後で、業務ユーザーの行動がどう変わったかを調べました。サンプル規模や業務ユーザーの厳密な定義は、記事内では示されていません。
+
+**主な結果**
+
+1. **業務ユーザーによる最先端モデルへのリクエストが増加。** 4月20日から11月22日までに、アクティブな業務ユーザー1人あたりの最先端モデルへの週間リクエストは3.5倍になりました。全体のリクエストは1.4倍です。
+2. **技術職ほどよく使う。** エンジニアリングやITのユーザーは、管理部門や営業などよりも大型の推論モデルを頻繁に使っていました。一例として、研究部門の平均的なユーザーが最先端モデルに送るメッセージの割合は、平均的な業務ユーザーの1.18倍です。
+3. **ベンチマークの伸びが大きい部門ほど利用が速く伸びる。** GDPvalを使い、タスクを部門ごとに分類して、GPT-5.6のGPT-5.5からの改善幅と、各部門の最先端モデル利用シェアの変化を比べました。調べた19部門全体での、能力向上と利用増加の相関は0.34でした。
+
+**解釈**
+
+OpenAIは、0.34という相関から、ベンチマークは利用の予測に役立ち得る一方、利用に影響する要因のすべてを説明するわけではないとしています。GPT-5.6は全体ではGPT-5.5を上回りましたが、向上幅は業務の種類によって異なりました。業務ユーザーはますます最先端モデルに向かっており、新しい能力と使われ方をあわせて見ていくことが、需要の推移の理解に役立つと結論づけています。

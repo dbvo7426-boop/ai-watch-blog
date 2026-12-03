@@ -1,14 +1,26 @@
 ---
-title: "Ask Family Link makes managing parental controls easier"
-description: "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AskFamilyLink_thumbnail.max-600x600.format-web"
+title: "Google、Gemini搭載のペアレンタルコントロール支援「Ask Family Link」を開始"
+description: "Family Linkアプリ内のチャットで、子どもの画面時間の把握、端末設定の変更、状況に合わせたアドバイスを受けられる。まず米国で英語から提供される。"
 pubDate: 2026-12-01
 category: gemini
 type: news
-tags: []
+tags: [Google, Gemini, Family Link, ペアレンタルコントロール, 画面時間]
 source: https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Googleは、Family Linkアプリに組み込まれたGeminiベースの対話型アシスタント「Ask Family Link」を発表しました。親は、子どものデジタル習慣の把握、設定の変更、アドバイスの取得を、質問するだけで行えます。Family Linkはすでに、YouTube、Google検索、Google Playなどで、1日の利用上限、休止時間の設定、年齢に応じた保護機能を提供しています。
 
-一次情報: https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/
+**できること**
+
+- **デジタル習慣の把握:** 子どもが端末やアプリをどう使っているかをより明確に確認でき、健全な画面利用に導く助けになります。
+- **チャットでペアレンタルコントロールを変更:** 「夕食の間、Alexのスマホをロックして」「休止時間を午後8時に変更して」「ボーナスの画面時間を30分与えて」といった依頼で、子どもの端末設定を直接更新でき、変更はすぐに反映されます。
+- **子どもに合わせたアドバイス:** 子どもの端末の状態と画面時間のデータ、ウェブ上の情報を使い、自由な質問に答えます。設定変更が役立つ理由や、School Time、Parent-Managed Contactsなどの設定方法も案内します。
+
+**プライバシー**
+
+Googleは、厳格なプライバシー保護を適用するとしています。チャット履歴は、いつでも確認・削除でき、プライバシー設定も管理できます。アシスタントはGeminiで動きますが、子どもの画面時間データやペアレンタルコントロールの設定は、生成AIモデルの学習には使われません。
+
+**提供状況**
+
+まず米国で英語から提供を始めます。Googleは、より多くの市場と言語へ近く広げる計画としていますが、時期は示していません。料金は明らかにされていません。
