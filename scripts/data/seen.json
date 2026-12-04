@@ -1762,7 +1762,8 @@
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/index/how-we-measure-alignment",
-    "https://openai.com/business/customer-stories/pillsbury"
+    "https://openai.com/business/customer-stories/pillsbury",
+    "https://openai.com/index/expanding-ai-access-california-government"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -2100,7 +2101,11 @@
     "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
     "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
     "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-    "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+    "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+    "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+    "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+    "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
