@@ -297,7 +297,8 @@
     "https://www.anthropic.com/news/roadshow-launch",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
     "https://www.anthropic.com/news/ipo-close",
-    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "https://www.anthropic.com/news/joint-statement-cryptography"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1764,7 +1765,8 @@
     "https://openai.com/index/how-we-measure-alignment",
     "https://openai.com/business/customer-stories/pillsbury",
     "https://openai.com/index/expanding-ai-access-california-government",
-    "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
