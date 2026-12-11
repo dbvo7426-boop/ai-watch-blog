@@ -298,7 +298,8 @@
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
     "https://www.anthropic.com/news/ipo-close",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-    "https://www.anthropic.com/news/joint-statement-cryptography"
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://www.anthropic.com/news/risk-report-updates"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1772,7 +1773,11 @@
     "https://openai.com/index/millennium-expands-openai-access",
     "https://openai.com/index/violence-interventions-in-chatgpt",
     "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://openai.com/index/honoring-human-rights-defenders",
+    "https://openai.com/policies/au-privacy-information",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1902,7 +1907,10 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+    "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2132,7 +2140,13 @@
     "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
     "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
     "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
-    "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+    "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+    "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+    "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+    "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+    "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+    "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+    "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
