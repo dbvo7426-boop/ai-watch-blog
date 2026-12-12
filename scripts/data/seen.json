@@ -1777,7 +1777,9 @@
     "https://openai.com/index/investing-in-san-francisco-housing",
     "https://openai.com/index/honoring-human-rights-defenders",
     "https://openai.com/policies/au-privacy-information",
-    "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1910,7 +1912,8 @@
     "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
     "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
     "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2146,7 +2149,9 @@
     "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
     "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
     "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-    "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+    "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+    "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+    "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
