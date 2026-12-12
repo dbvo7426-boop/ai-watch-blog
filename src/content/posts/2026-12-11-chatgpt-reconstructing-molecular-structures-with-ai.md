@@ -1,14 +1,25 @@
 ---
-title: "Reconstructing molecular structures with AI"
-description: "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert result"
+title: OpenAIとLigo Biosciences、クライオ電顕のベンチマーク「CryoAnalysisBench」を公開 GPT-6.2 Astraが一部で専門家に並ぶ
+description: 100タスクのベンチマークで、クライオ電顕の密度マップ再構成と原子モデル構築をAIエージェントに課した。GPT-6.2 Astraは専用ソフトなしで、一部のデータセットで専門家水準の分解能に達した。
 pubDate: 2026-12-10
 category: chatgpt
 type: news
-tags: []
+tags: [OpenAI, GPT-6.2 Astra, CryoAnalysisBench, クライオ電顕, ライフサイエンス, Codex]
 source: https://openai.com/index/reconstructing-molecular-structures-with-ai
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+OpenAIとLigo Biosciencesは、AIエージェントによるクライオ電子顕微鏡(クライオ電顕)解析を評価するベンチマーク「CryoAnalysisBench」を発表しました。クライオ電顕は構造に基づく創薬の土台となる手法で、データ解析には大量の計算と専門家の判断が必要で、数週間かかることもあります。
 
-一次情報: https://openai.com/index/reconstructing-molecular-structures-with-ai
+**ベンチマークの内容**: 全100タスクで、密度マップの再構成が50、密度マップからのモデル構築が30、生の顕微鏡動画から原子モデルまでの一連の流れが10、局所分解能の改善が10です。対象は40kDaから3.4MDaまでの複合体とアデノウイルス粒子全体で、膜タンパク質、リボソーム、アミロイド線維なども含みます。エージェントはインターネットに接続しない隔離コンテナで自律的に作業し、成果物は専門家が作った構造と照らして採点されます。
+
+**GPT-6.2 Astraの動き**: 標準のCodex環境で、Astraは生の顕微鏡動画から密度マップを再構成し、与えられたマップとタンパク質配列から原子モデルを構築しました。RELIONやCootのような専用ソフトを使わない実行では、動き補正、粒子の選別と分類、精密化のコードを自分で書き、数千本の動画を処理しました。一部のデータセットでは数時間で完了しています。
+
+**結果**
+
+- 標準的な3つの試料では、補正後のハーフマップ分解能が登録済みの値から0.1オングストローム以内でした。アポフェリチン1.50Å、βガラクトシダーゼ1.76Å、20Sプロテアソーム2.03Åです。
+- より難しい対象では、150kDaのインフルエンザ・ヘマグルチニン三量体で3.17Å、110kDaの亜硝酸還元酵素で3.09Åでした。
+- モデル構築では、80%超の複合体で主鎖が登録構造とよく一致しました(CαのlDDTが0.85以上)。huntingtin-HAP40とSPT-ORM1のモデルでは、登録構造より立体衝突が少なく、MolProbityのスコアも良好でした。
+- 専用ツールを使えない場合、マップ再構成にかかる時間は平均で約半分でした。AstraがGPU向けの解析ソフトを自作したためです。
+
+**留意点**: OpenAIは、Astraが専門家水準を示したのは主に易しい複合体だとしています。成績が振るわなかった例では、序盤の判断が最後まで響いており、中間結果を評価して判断を見直す力が信頼性の鍵になると述べています。結果は、エージェントがクライオ電顕で実用に近づきつつあるという位置づけで、専門家の代替とはされていません。100タスク全体のスコアは、記事では明らかにされていません。
