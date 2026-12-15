@@ -300,7 +300,8 @@
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/risk-report-updates",
-    "https://www.anthropic.com/news/physical-ai"
+    "https://www.anthropic.com/news/physical-ai",
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1787,7 +1788,11 @@
     "https://openai.com/index/is-insurance-the-answer",
     "https://openai.com/business/customer-stories/mixi-codex",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-    "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "https://openai.com/index/the-judgement-bubble",
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://openai.com/index/enterprise-ai-in-2027",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1923,7 +1928,10 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
     "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+    "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2164,7 +2172,15 @@
     "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
     "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
     "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
-    "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+    "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+    "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+    "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+    "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+    "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+    "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+    "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+    "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+    "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
