@@ -302,7 +302,8 @@
     "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/news/physical-ai",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-    "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "https://www.anthropic.com/news/model-hardware-standard-arm"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1794,7 +1795,8 @@
     "https://openai.com/index/dynamic-weird-machine-programming",
     "https://openai.com/index/enterprise-ai-in-2027",
     "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1934,7 +1936,9 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2189,7 +2193,12 @@
     "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
     "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
     "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
-    "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/"
+    "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+    "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+    "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+    "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+    "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
