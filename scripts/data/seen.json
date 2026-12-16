@@ -301,7 +301,8 @@
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/news/physical-ai",
-    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1931,7 +1932,8 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2180,7 +2182,13 @@
     "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
     "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
     "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
-    "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+    "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+    "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+    "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+    "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
