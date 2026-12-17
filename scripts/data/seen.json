@@ -1796,7 +1796,9 @@
     "https://openai.com/index/enterprise-ai-in-2027",
     "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "https://openai.com/index/global-post-election-report",
+    "https://openai.com/business/customer-stories/perfectted"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1938,7 +1940,9 @@
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2201,7 +2205,9 @@
     "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
     "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
     "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-    "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+    "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+    "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+    "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
@@ -2225,6 +2231,7 @@
     "https://stability.ai/news-updates/introducing-our-new-svp-head-of-product-ryan-ellis",
     "https://stability.ai/news-updates/stability-ai-announces-investment-from-wpp-and-new-partnership-to-shape-the-future-of-media-and-entertainment-production",
     "https://stability.ai/news-updates/sharing-a-new-way-to-work-with-stable-audio",
-    "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names"
+    "https://stability.ai/news-updates/stability-ai-latest-funding-backed-by-entertainment-industry-biggest-names",
+    "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
   ]
 }
