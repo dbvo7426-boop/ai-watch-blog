@@ -1,14 +1,29 @@
 ---
-title: "Disrupting a deceptive recruitment operation"
-description: "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we "
+title: Anthropic、OpenAI、Metaが、外国人をロシア軍に欺いて勧誘する工作を摘発
+description: AnthropicのThreat Intelligenceチームは、モスクワのソフトウェア会社を隠れ蓑にした勧誘網が、ClaudeをCRM、アプリ、給与管理の裏方作業に使っていたと報告した。12件以上のアカウントを停止し、他のプラットフォームに指標を共有した。
 pubDate: 2026-12-15
 category: claude
 type: news
-tags: []
+tags: [Anthropic, Claude, 脅威インテリジェンス, 安全性, Meta, OpenAI]
 source: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Anthropic、OpenAI、Metaの3社は、ウクライナ戦争のために外国人をロシア軍へ欺いて勧誘する工作に使われていた、それぞれのサービス上の活動を検知し、遮断しました。Anthropicは、Claudeがどう使われたかを中心にした報告書を公開しており、Metaが寄せた部分も含まれます。
 
-一次情報: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+**工作の概要**: 2026年9月、Anthropicの自動検知が約3か月半使われていたアカウントを検出しました。調べると、それはモスクワ登録のソフトウェア会社Skala Technologies LLCが運営する工作の少なくとも12アカウントの1つで、少なくとも52人が関わっていました。Anthropicは、この会社が勧誘活動の隠れ蓑だったと高い確度で評価し、GTG-23003として追跡しています。標的は、ジンバブエ、エスワティニ、コンゴ民主共和国、ボツワナ、エクアドルなどの、経済的に弱い立場の求職者です。
+
+**欺瞞の内容**: 運転手、配管工、技術者などの非戦闘業務で、一時金約1万5,000ドル、月給約2,500ドルという条件が示されました。Anthropicが確認した記録では、一時金を全額払う意図はなく、勧誘された人は前線の兵士として入隊させられる予定でした。Skalaは入隊した候補者1人あたり約240万〜340万ルーブル(約2万9,000〜4万1,500ドル)を受け取り、勧誘された人の名義で開設したロシアの銀行口座から資金を引き出していたとされます。
+
+**Claudeの使われ方**: Claudeはこの工作の裏方として使われました。
+
+- 最初の接触からロシア到着までを追うCRMを作り、保守させ、「渡航準備度」で候補者を採点しました。
+- 英語、フランス語、スペイン語の勧誘担当者向けスクリプトを書かせ、止められにくい経由ルートの探索を手伝わせました。
+- 勧誘された人の位置情報を追跡し、通話履歴とSMSにアクセスできるAndroidアプリを作らせました。
+- 職員向けの給与表、日報、ダッシュボードを作らせました。
+
+一方、Claudeは、ジンバブエの銀行明細の偽造、ロシアの旅行バウチャーの複製、偽の保証書の作成、宣伝物への軍事的な内容の追加を断りました。
+
+**規模**: 2026年9月に約190人が勧誘の流れに入り、少なくとも61人がビザの手続きを受け、少なくとも15人がロシアへの到着を記録され、1人が入隊を記録されていました。Metaによれば、工作はFacebook、Instagram、Threads、WhatsAppを使い、広告では1万〜1万8,000ドルの契約金をうたっていました。
+
+**対応**: 3社ともアカウントを停止しました。Anthropicは他のプラットフォームに指標を共有し、後から作られたアカウントを見つけられる新しい検知手法を開発し、欺瞞的な勧誘に特化した方針、検知、審査の仕組みも設けました。調査団体INPACTと人権団体には詳細を伝えましたが、標的となった個人には直接連絡していません。Anthropicは、個々のプロンプトを見るだけでは通常の業務に見え、全体を見て初めて目的が分かったと説明し、単独の企業では工作の全体像は見えないとしています。

@@ -1,14 +1,23 @@
 ---
-title: "From better models to faster inference with Etched"
-description: "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% "
-pubDate: 2026-12-18
+title: "OpenAIのモデルがEtchedの新チップ向け推論カーネルを作成 28時間でルーフライン97%に到達"
+description: "OpenAIとEtchedの共同の取り組みで、モデルが学習データにないアーキテクチャ向けの推論カーネルを開発・最適化した。Kimi K3のプリフィルのスループットを14.2%、DeepSeek-V3.1のデコード速度を最大116%向上させた。"
+pubDate: 2026-12-19
 category: chatgpt
 type: news
-tags: []
+tags: [OpenAI, Etched, 推論, カーネル, ハードウェア]
 source: https://openai.com/index/faster-inference-with-etched
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+OpenAIとEtchedは、OpenAIのモデルが、新しいチップ向けの推論ソフトウェアを数時間で開発・最適化できることを示しました。通常は、ハードウェアへの深い理解と時間のかかるカーネル開発が必要な作業です。Etchedのアーキテクチャとプログラミング環境は、モデルの学習データに含まれていません。モデルはEtchedのプログラミングモデルとアーキテクチャの文書をもとに作業しました。
 
-一次情報: https://openai.com/index/faster-inference-with-etched
+**結果**
+
+- **Kimi-K3のGated MLAカーネル**: 数値的に正確なカーネルをモデルが作り、28時間でルーフラインの97%まで最適化しました。ルーフラインとは、ハードウェアの演算性能とメモリ帯域の限界から決まる性能の上限です。コサイン類似度は0.999超でした。
+- **Kimi-K3-2.8Tのプリフィル**: 専門のカーネルエンジニアとAIエージェントがすでに最適化した実装を出発点に、30時間でチップあたりのプリフィルのスループットを14.2%向上させました。コサイン類似度は0.999超です。
+- **DeepSeek-V3.1 671Bのデコード**: 同時実行数ごとに速度が上がりました。C=1で27%、C=16で49%、C=256で116%で、いずれもKLダイバージェンスは0.015以下です。
+- **Kimi KDA Decodeカーネル**: 同時実行数8で、エンジニアが最適化した基準より21.25%改善しました。
+
+OpenAIは、学習データにないハードウェアでも、モデルが計測結果を手がかりに有効な変更を見つけ、最適化の技法を適用できた例だとしています。異種の計算基盤にまたがって汎化する力の初期の証拠と位置づけ、新たに対応するモデル向けのソフトウェアを、エンジニアだけの場合より大幅に速く作れ、従来数週間から数か月かかる作業が数時間から数日で済むと述べています。
+
+**明らかにされていない点**: 絶対的なスループットの数値、比較に使ったハードウェアの詳細、記事で名前が出たもの以外のモデルのバージョン、商業的な条件は記載されていません。OpenAIは、Etchedが量産へ拡大するなかで、同社の第1世代システムでの協力を続けるとしています。

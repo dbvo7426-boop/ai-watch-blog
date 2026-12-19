@@ -1,14 +1,28 @@
 ---
-title: "A more helpful creative agent in Google Flow"
-description: "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.fo"
+title: "Google Flow、作り直したクリエイティブ・エージェントをAI Ultra向けに先行提供"
+description: "Flowのエージェントは、最長60秒の複数ショット動画の計画・生成・採点・編集を1つのチャットで行い、ナレーション、Lyriaの音楽、モーショングラフィックスにも対応。対象のGoogle AI Ultra契約者にデスクトップWebで先行提供が始まった。"
 pubDate: 2026-12-15
 category: gemini
 type: news
-tags: []
+tags: [Google, Google Flow, Google Labs, 動画生成, エージェント, Lyria]
 source: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Google Labsは、動画制作ツール「Google Flow」のエージェントを作り直したと発表しました。1つのチャットの中で、最長60秒の複数ショット動画の計画、生成、採点、編集ができます。記事はプロダクトマネージャーのAnika Ahluwaliaが書いており、制作上の判断はそのつど利用者が握ると説明しています。長めで複数の手順にわたる作業向けに、標準モードと深い思考モード(Deep Thinking)があります。
 
-一次情報: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+**主な機能**
+
+- ショットの計画: 参考ビジュアル、クリップ、ストーリー、映像のスタイルを含むショットリストを作り、Flowがそれを編集済みの動画にまとめます。
+- 裏付け: 参考画像や正確なロゴをアップロードでき、実世界の文脈には、ウェブ調査とGoogleマップを使えます。
+- ナレーションと音楽: 複数ショットにわたるナレーションを生成し、カットを音声のタイミングに合わせ、Lyriaで作った連続したBGMを付けます。
+- モーショングラフィックス: アップロードしたロゴを動かし、ブランドマークを歪めずに配置し、動く文字、図、製品のモックアップ、グラフを使った解説動画を作れます。
+- 部分的な編集: タイトルカードの文字、特定のショット、ナレーションのタイミングを、動画全体を作り直さずに変更できます。
+- 書き出し: 最後のフレームにロゴやモーショングラフィックスを足し、完成版を16:9、9:16、1:1に変換できます。
+
+**提供範囲と費用**
+
+- 2026年12月15日に、対象のGoogle AI Ultra契約者向けに、デスクトップWebのflow.google.comで先行提供が始まりました。対象者は自動で切り替わり、設定から従来のFlowに戻せます。
+- Googleは2027年初めに提供を広げる予定です。先行提供は18歳以上が対象で、提供状況は契約プラン、プラットフォーム、地域によって異なります。
+- プレビュー期間中、エージェントによる計画とコード実行に追加料金はかかりません。生成した画像と動画には、通常のFlowクレジットを消費します。
+- プランの料金と対象国の一覧は、記事では明らかにされていません。

@@ -1,14 +1,44 @@
 ---
-title: "How Gemini 4 is helping scientists accelerate their research"
-description: "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.fo"
+title: "Google DeepMind、Gemini 4による量子物理・タンパク質・酵素研究の成果を公開"
+description: "Google Antigravityでの事例として、CASP17でのAlphaFold 3の精度向上、800種超の酵素の実験検証、オープンソースのシミュレーションソフトの最大54%の高速化を報告。無料利用の試行プログラムは研究者1万人超が参加。"
 pubDate: 2026-12-15
 category: gemini
 type: news
-tags: []
+tags: [Google DeepMind, Gemini 4, Antigravity, AlphaFold, 科学, 酵素工学]
 source: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Google DeepMindの科学チームは、エージェント基盤「Google Antigravity」でGeminiモデルを使った科学者たちの事例を公開しました。
 
-一次情報: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+**量子物理**
+
+スタンフォード大学の物理学者Patrick Haydenは、DeepMindの客員研究者としてGeminiを使い、熱雑音と小さな欠陥の両方に耐える3次元量子メモリのモデル群を特定しました。証明はLean 4で形式的に検証されており、査読前のプレプリントとして共有されています。この成果は、「受動的な3次元量子メモリ」が数学的に可能であることを示すとしています。
+
+**タンパク質構造予測(CASP17)**
+
+Geminiのエージェントが、難しいCASP17の課題について、AlphaFold用のカスタムな進化配列の入力を生成しました。
+
+- 新たに実験構造が公開された15の課題で、AlphaFold 3とのTMスコアの平均が0.66から0.84に上がりました。
+- 実験にほぼ並ぶ予測(TMスコア0.90以上)の課題は5件から10件へ倍増しました。
+- 素のAlphaFold 3では予測が不十分だった17サブユニットのリングについて、信頼度の高い4サブユニットの部分から、閉じていて衝突のないリングをGeminiが組み上げました。
+
+**酵素工学**
+
+研究者は3つの反応で、800種を超える酵素を設計し、実験室で検証しました。
+
+- モデルのエステラーゼ: 狙った編集を加えた30件の設計がすべて活性を保ち、最良のものは1.6倍速くなりました。Geminiは、同種で最速とされる新規設計のセリンエステラーゼも生み出しました。
+- DEHP分解酵素: 複数の変異を加えた変異体の92%が活性を保ち、可溶性タンパク質の収量は最大2.6倍に上がり、測定のばらつきは6分の1に減りました。
+- 細菌のルビスコ(R. rubrum): 約300件の設計のうち約3分の1が、天然の酵素より速くCO2を変換し、最大で1.37倍でした。Googleはこれを初期段階の成果とし、作物の収量を変える突破口にはさらに多くの研究が必要だと述べています。
+
+**オープンソースのシミュレーションソフト**
+
+Geminiは、最も引用されているオープンソースのシミュレーションエンジン10本のうち9本の高速化を支援しました。8つのパッケージ群でプルリクエスト63件がマージ済みで、さらに審査中のものがあります。
+
+- 代表的なワークフローの所要時間は平均54%減り、個別の事例では最大96%減りました。
+- 標準的なxTBのワークフローは平均44%短くなりました。Googleは、2週間かかるコンフォーマー探索が約1週間になりうるとしています。
+- すべてがマージされて普及した場合、年間で数十億CPUコア時間の追加に相当し、中規模の国立スーパーコンピューターを常時稼働させるのに近いとGoogleは見積もっています。
+
+**研究者向けの提供**
+
+Googleは2026年10月のGemini 4の公開に合わせて、研究者がAntigravityで最新のGeminiモデルを最高の利用枠で無料で使える試行プログラムを始めました。応募は約5万件あり、100を超える国と地域、1,800超の機関から、学術・非営利の研究者1万人超が参加しています。記事に載っているフォームから、待機リストに申し込めます。

@@ -1,14 +1,30 @@
 ---
-title: "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount"
-description: "<p>In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secr"
+title: "Copilotコードレビュー:MaxとAdaptive、セキュリティスキャンがGA、30%割引も開始"
+description: "Copilotコードレビューの5機能が一般提供に。2026年12月15〜31日に開始されるAdaptive自動レビューは30%割引になります。"
 pubDate: 2026-12-15
 category: copilot
 type: news
-tags: []
+tags: [GitHub Copilot, コードレビュー, GA, 料金]
 source: https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/
-draft: true
+importance: high
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Copilotコードレビューの5つの機能が一般提供(GA)となり、あわせて自動レビューのホリデー割引が始まりました。
 
-一次情報: https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/
+## ホリデー割引
+
+2026年12月15日から12月31日(太平洋時間、23:59 PTまで)に開始された、**Adaptive**努力レベルの自動レビューは、自動レビューをいつ有効にしたかにかかわらず30%安くなります。手動レビューや、Lite・Balanced・Maxの自動レビューは対象外です。適用を受けるには、自動レビューを有効にしてレビュー努力レベルをAdaptiveに設定します。詳細な条件は gh.io/ccr-holiday-promotion-2026 にあります。
+
+## GAとなった機能
+
+- **Adaptive(適応型)レビュー努力:** Copilotがプルリクエストの複雑さとリスクを評価し、Lite・Balanced・Maxのいずれかでレビューします。エンタープライズ・組織・リポジトリで設定した上限は超えません。選ばれたレベルは各レビューに表示されます。
+- **Maxレビュー努力:** 最も徹底的な選択肢で、異なるプロバイダーのモデルによる独立したレビューを実行し、結果を1つに統合します。1レビューあたりのAIクレジット平均コストの目安は、Liteが約$0.25、Balancedが約$1.50、Maxが約$10です。
+- **Secret Protection AIスキャン:** プルリクエストで追加された行に含まれる露出シークレットを検出します。既知の形式(150社以上のパートナーによる500種類超)に加え、形式のないシークレットもLLMで検出します。デフォルトはオフで、Secret ProtectionのAIクレジットを使用します。
+- **依存関係の脆弱性:** 追加・更新されたパッケージをGitHub Advisory Databaseと照合し、深刻度と最初の修正バージョンをコメントします。低深刻度の勧告は報告されません。デフォルトはオフです。
+- **ライセンス準拠:** パッケージのライセンスが、組み込みの一般的に許可されるOSSライセンス一覧外の場合にコメントします。エンタープライズのライセンスポリシーは使いません。デフォルトはオフです。
+
+後ろの3つは、組織またはリポジトリ設定の Copilot > Code review で有効化し、AIクレジット消費が増えます。
+
+## 注意点
+
+**2027年1月14日**に、他の設定がない場合の組み込みデフォルトがBalancedからAdaptiveに変わります。許可されていればAdaptiveがMaxを選ぶこともあり、AIクレジット消費が増える可能性があります。現状を維持するにはBalancedを明示的に選択してください。また、プレビュー中に保存したMax・Adaptive・スキャンの設定は、プレビュー機能を無効にしていた組織でも適用されるようになり、レビューのクレジット消費が増えることがあります。

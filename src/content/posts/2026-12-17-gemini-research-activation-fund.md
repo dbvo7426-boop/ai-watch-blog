@@ -1,14 +1,24 @@
 ---
-title: "A new fund to help scientists validate AI-generated ideas"
-description: "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Research_activation_fund_header.max-600x600.fo"
+title: "Google.orgとDeepMind、AIが生んだ仮説を実験室で検証する基金を開始 受給9団体を発表"
+description: "研究活性化基金は、選ばれた団体に資金、計算資源、高度なAIモデルへのアクセスを提供し、AIが出した着想を実験室で検証する。受給者9団体は公表されたが、金額や条件は明らかにされていない。"
 pubDate: 2026-12-17
 category: gemini
 type: news
-tags: []
+tags: [Google.org, Google DeepMind, 科学, 助成, 研究活性化基金]
 source: https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/
-draft: true
+importance: low
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Google.orgとGoogle DeepMindは、AIが生んだ仮説を物理的な実験室で検証する科学者を支援する「研究活性化基金」を始めました。この検証は費用も時間もかかることが多い工程だと、記事は説明しています。受給者は、資金、計算資源、高度なAIモデルへのアクセスを受けられます。金額、応募条件、助成期間、報告義務、知的財産の扱い、締め切りは、記事では明らかにされていません。
 
-一次情報: https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/
+**選ばれた9つの受給者とプロジェクト**
+
+1. インペリアル・カレッジ・ロンドン: たばこの煙や大気汚染に含まれる発がん性物質に、ヒトの一部の細胞が弱い理由の解明
+2. Alliance Bioversity International and CIAT: 土壌の菌類に強いバナナのためのゲノム編集
+3. ペンシルベニア大学: 免疫細胞が固形がんを攻撃できるようにする、AI設計の遺伝子の指示
+4. Drugs for Neglected Diseases initiative(DNDi): 寄生虫の幼虫と成虫の両方を駆除する治療薬
+5. ブリガム・アンド・ウィメンズ病院: 集中力、脳のエネルギー、睡眠の必要に対する、中枢刺激薬ではない治療薬の可能性
+6. ベス・イスラエル・ディーコネス医療センター: ブリガムと共同で、同じ非刺激薬の治療を研究
+7. マサチューセッツ総合病院ゲノム医学センターとMGB神経科学研究所: アレキサンダー病に向け、培養した脳細胞のタンパク質の蓄積を取り除く薬
+8. MIT: 冷蔵保管が不要で、効果が長持ちするmRNA治療
+9. 国際ポテトセンター(CIP): サツマイモの苗を、より高い温度で保管できるシステム

@@ -1,14 +1,28 @@
 ---
-title: "GitHub Noodles is in technical preview"
-description: "<p>GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gav"
+title: "GitHub Noodles、テクニカルプレビューを開始"
+description: "Noodlesは、リポジトリの隣でノートやプロトタイプ、決定事項、チェックリストを人とコーディングエージェントが共有する招待制の新ワークスペースです。"
 pubDate: 2026-12-15
 category: copilot
 type: news
-tags: []
+tags: [GitHub Noodles, テクニカルプレビュー, コーディングエージェント, MCP]
 source: https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+GitHub Noodlesは、招待制のテクニカルプレビューとして公開された新しいワークスペースです。GitHubはnoodleを「人とコーディングエージェントが協働するための、生きたワークスペース」と説明しています。リポジトリの隣に置かれ、ノート、プロトタイプ、ホワイトボード、決定事項、チェックリストを蓄積することで、検討の経緯を引き継げます。
 
-一次情報: https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/
+## 主な機能
+
+- **決定事項(Decisions):** 担当者、期限、理由とともに記録され、新しいメンバーやエージェントも確定事項を把握できます。
+- **クリック可能なHTMLプロトタイプ:** 本番コードを書く前に、操作できるプロトタイプを作って共有できます。
+- **共有Markdownページ:** 最初は非公開で、準備ができたら共有可能。チームメイトやエージェントがインラインコメントできます。
+- **チェックリストとGitHub Issue:** 承認された計画をタスクに分解し、人やエージェントに割り当てられます。項目はIssueにでき、マージされたプルリクエストまで追跡できます。
+- **落書き風ホワイトボード:** 仕様やプロトタイプの隣でフローや図をスケッチできます。
+
+## エージェントとの連携
+
+ブラウザ上では、NoodlesのGitHub Copilotがページの下書き・レビュー・改善を行い、要件や決定事項、承認済みプロトタイプを読んで計画をチェックリストに変換できます。ローカルのコーディングエージェント向けには、NoodlesプラグインがMCPサーバー、ツール、スキルを提供し、エージェントがワークスペースを読み、タスクを引き受け、進捗を投稿できます。
+
+## 提供状況と費用
+
+利用は招待制です。個人はウェイトリストに登録でき、組織オーナーは組織としてのアクセスを申請できます。登録してもアクセスが保証されるわけではなく、承認されるとメールで通知されます。NoodlesのCopilot機能はGitHub AIクレジットを消費し、AIクレジットが有効な別のCopilotプランが必要になる場合があります。詳細は docs.github.com/github-noodles を参照してください。

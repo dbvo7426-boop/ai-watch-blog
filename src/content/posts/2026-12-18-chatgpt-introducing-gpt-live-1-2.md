@@ -1,14 +1,28 @@
 ---
-title: "Introducing GPT-Live-1.2 with full-duplex video"
-description: "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and re"
+title: "OpenAI、聞く・話す・見るを同時にこなす音声モデル「GPT-Live-1.2」を公開 全二重のビデオに対応"
+description: "GPT-Live-1.2はChatGPTの有料プランの標準音声モデルになり、iOSとAndroidでライブビデオと画面共有が使える。APIでも提供され、新パラメーターspeech_eagernessで応答の間合いを調整できる。"
 pubDate: 2026-12-18
 category: chatgpt
 type: news
-tags: []
+tags: [OpenAI, ChatGPT, GPT-Live-1.2, 音声, ビデオ, Realtime API]
 source: https://openai.com/index/introducing-gpt-live-1-2
-draft: true
+importance: high
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+OpenAIは、同社で最も賢く自然な音声モデルとする「GPT-Live-1.2」を発表しました。全二重(同時に双方向)のビデオに標準で対応します。先行するGPT-Live-1は、聞きながら話せる全二重の音声方式を導入していました。1.2はこれを映像まで広げ、ChatGPTが聞く、話す、見るを同時に行えます。会話中は音声に加え、カメラや共有した携帯の画面のフレームを処理し続け、自分で話すタイミングを決めたり、複雑な推論を高性能モデルに任せたりします。
 
-一次情報: https://openai.com/index/introducing-gpt-live-1-2
+**できること**: OpenAIは、組み立て家具やパンクしたタイヤの交換といった手順ごとの案内、ヨガのフォームが崩れた瞬間に反応するような先回りのフィードバック、メニューや標識の翻訳、共有した携帯画面を見ながらの操作案内を挙げています。カメラはユーザーがライブビデオをオンにしたときだけ動きます。回答の詳しさや口を挟むタイミングに関する指示への追従も改善し、アクセントの一貫性も高まりました。騒がしい場所でも話者を区別し、自分に話しかけられているかを認識できるとしています。
+
+**提供状況**
+
+- ChatGPTのPlus、Pro、Business、Enterpriseでは、GPT-Live-1.2が標準の音声モデルになりました。Codexの音声とDotsとの通話にも使われます。
+- FreeとGoのユーザーの標準は「GPT-Live-1.2 Quip」です。GPT-Live-1.1より知能が高く、音声の知覚と指示への追従も改善されています。
+- ライブビデオと画面共有は、Plus、Pro、Business、EnterpriseのiOS・Androidで使えます。12月初めに終了した高度な音声モード(Advanced Voice)に代わるものです。
+- ChatGPTには新しい声が15種類増え、11言語で計41種類になりました。APIは10種類増え、計40種類です。
+- 開発者は、全二重ビデオを含むGPT-Live-1.2をOpenAI APIで使えます。新パラメーター`speech_eagerness`で、応答の速さを調整できます。
+
+**ベンチマーク**: OpenAIによれば、評価した他のモデルと比べ、ビデオの5つのベンチマークのうち4つで上回るか並び、音声の5つのうち4つで他のモデルを上回りました。個々のスコアは元記事の表にあり、ここでは省略します。
+
+**安全性**: 映像入力に対する安全性の訓練と、実写・合成の映像による新しい評価を追加しました。音声の安全性評価も、センシティブな話題や10代との対話まで広げています。結果として、音声の安全性評価の大半でGPT-Live-1.1を、映像の安全性評価で高度な音声モードを上回ったとしています。
+
+**既知の制約**: ライブビデオでは、素早い動きを見逃す、小さな文字を読み違える、実際は飛ばした手順を完了したと言う、といった誤りが起こりえます。視覚障害者向けのBe My Eyesが、アクセシビリティ用途でモデルを試験しています。

@@ -1,14 +1,24 @@
 ---
-title: "Advancing the Model Hardware Standard with Arm"
-description: "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model "
+title: Anthropic、ArmとHHMI Janeliaとモデル・ハードウェア・スタンダードを拡張 InfineonやAWSなどが採用へ
+description: AIエージェントが物理機器を安全に操作するための仕様「Model Hardware Standard」が、多数の機器の一括管理や低消費電力のセンサーにも対応した。Anthropic、Arm、Janeliaはオープンソース化を準備している。
 pubDate: 2026-12-16
 category: claude
 type: news
-tags: []
+tags: [Anthropic, Claude, Model Hardware Standard, Arm, ロボット, フィジカルAI]
 source: https://www.anthropic.com/news/model-hardware-standard-arm
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Anthropicは、この1年、HHMI Janelia Research Campusと、コンピューティング基盤企業のArmとともに、Model Hardware Standard(MHS)をセンサーからロボットまで幅広い機器に広げる作業を進めてきたと発表しました。MHSは研究プレビュー段階の仕様で、AIエージェントが物理機器を安全に操作できるようにします。エージェントは1つのインターフェースで異なる機器を制御でき、機器ごとに安全上の限界値を設定します。ライフサイエンス、先端製造、ロボット、航空宇宙などの企業が、機器へのエージェントの接続に使っているとしています。
 
-一次情報: https://www.anthropic.com/news/model-hardware-standard-arm
+**Armの役割**: Armは主要な共同開発者で、標準のネットワーク機能の構築にも貢献しました。単体の機器から大規模な機器群へ対象を広げ、権限を持つエージェントがネットワーク上の多数の機器を見つけて操作できます。たとえば工場では、異なるメーカーのロボットとカメラをエージェントが連携させられます。メモリや電力に制約のある機器にも拡張し、温度センサー内のチップ上でMHSを動かして、中継用のコンピューターなしでエージェントが測定値を読み取れます。
+
+**パートナーの対応**: Anthropicは、ここ数か月、Armとともにハードウェアベンダーやクラウド事業者の製品への組み込みを進めてきました。
+
+- **チップ**: Infineonが自社チップをMHSに対応させており、NXP Semiconductorsは、機器メーカー向けに提供するAIソフトウェアに標準を組み込む方法を検討しています。
+- **ロボット**: 協働ロボットアームのUniversal Robotsは、MHSを使い、各ロボット固有の安全限界を保ったままAIエージェントにロボットをプログラムさせました。顧客が使う制御ソフトウェアでMHSを使えるようにする準備を進めています。
+- **クラウド**: AWSは、AIエージェントを作るオープンソースのツールキット「Strands Agents」にMHS対応を追加し、企業がエージェントをロボットや工場の機械につなげられるようにします。Oracleは、自社クラウド上のエージェントがデータセンターや自動化ラボのロボットを連携させる使い方を検討しています。
+
+**事例**: Anthropicは、創薬、神経科学、量子コンピューティングなどの分野の研究者によるケーススタディを紹介しています。これは2026年8月の研究プレビュー開始時に公開されたものです。
+
+**今後**: プレビュー期間中は、パートナーとMHSの検証と改良を続けます。Arm、HHMI Janeliaとともに、ハードウェアを作る誰もが機器をAIエージェントにつなげられるよう、標準のオープンソース化を準備しており、近く続報があるとしています。オープンソース版の公開時期は示されていません。

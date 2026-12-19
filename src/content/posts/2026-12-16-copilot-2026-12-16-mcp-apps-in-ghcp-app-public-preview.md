@@ -1,14 +1,24 @@
 ---
-title: "MCP Apps in the GitHub Copilot app"
-description: "<p>You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.</p> <p>The"
+title: "GitHub CopilotアプリでMCP Appsが利用可能に"
+description: "GitHub Copilotアプリが、インタラクティブなMCP Appsにパブリックプレビューで対応しました。会話内またはサイドパネルで操作できます。"
 pubDate: 2026-12-16
 category: copilot
 type: news
-tags: []
+tags: [GitHub Copilot, MCP, パブリックプレビュー]
 source: https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/
-draft: true
+draft: false
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+GitHub Copilotアプリで、インタラクティブなModel Context Protocol(MCP)Appsがパブリックプレビューとして使えるようになりました。
 
-一次情報: https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/
+接続したMCPサーバーのツールがMCP Appを返すと、グラフを調べたり、ダッシュボードを確認したり、フォームに入力したりできます。会話の中で操作することも、対応するビューをセッションのサイドパネルで開いて、チャットを続けながら表示し続けることもできます。
+
+## 例
+
+- Datadog MCPサーバー:インタラクティブなレイテンシのグラフ。
+- Excalidraw MCPサーバー:インタラクティブなアーキテクチャ図。
+
+## 始め方
+
+MCP Appを提供するMCPサーバーを接続してください。インタラクティブなビューを持たないツールは、これまでどおり動作します。詳しくはドキュメントの「Using MCP Apps」を参照してください。

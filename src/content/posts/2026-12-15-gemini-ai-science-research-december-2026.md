@@ -1,14 +1,45 @@
 ---
-title: "How scientists really use AI, according to new data"
-description: "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.web"
+title: "GoogleとMIT FutureTech、科学者のAI利用実態を調べた調査結果を公開"
+description: "Geminiの科学分野のやり取り100万件超と科学者1,600人超への調査から、AI利用者は週平均約8時間を節約する一方、検証作業と未検証の仮説の山が新たなボトルネックになっていることがわかった。"
 pubDate: 2026-12-15
 category: gemini
 type: news
-tags: []
+tags: [Google, Google DeepMind, Gemini, 科学, 研究, MIT FutureTech]
 source: https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
-draft: true
+importance: medium
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+Google、Google DeepMind、MIT FutureTechは、研究者が実際にAIをどう使っているかを調べた論文「AI in Science: Early Insights」を公開しました。あわせて公開された解説記事は、Mihai CodreanuとJuan Mateos-Garciaが執筆しています。
 
-一次情報: https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
+**分析に使ったデータ**
+
+- Geminiアプリ、GoogleのAIモード、Gemini APIでの、匿名化された科学分野のやり取り100万件超(プライバシーを保つ手法で分析)
+- Google Antigravityでのエージェント型の科学ワークフロー18万5,000件
+- 科学向けの専用AIツール2万2,000件超
+- 世界の現役科学者1,600人超へのアンケート
+
+**時間と研究の幅**
+
+- AIを使う科学者のおよそ5人に4人が時間の節約を実感しており、平均で週8時間を節約しています。多くは浮いた時間を研究に回し、ある図では34%が研究成果に充てられていました。
+- 3分の2が、これまで現実的でない、あるいは不可能だと考えていた問いに取り組めるようになったと答えました。
+- 得られた効果として、分野をまたぐ発見(74%)、より野心的な目標(69%)、研究範囲の拡大(66%)が挙げられています。
+
+**AIの使われ方**
+
+- チャットボットやエージェントは、仮説の生成、コーディング、分析、執筆に使われています。タンパク質の構造や天気予報のような領域別の予測には、専用ツールが使われます。
+- Antigravityの科学ワークフローの約12%が、AlphaFold 2・3やAlphaGenomeなどの専用ツールに言及しています。Googleはこれを、汎用の「オーケストレーター」エージェントが領域特化ツールを動かす流れの初期の兆しと見ています。
+- AIは科学の下位分野の約94%、科学的なタスク全体の54%に関わっています。発表論文で最も多いタスクに絞ると79%に上がります。
+- コンピュータサイエンスと数学では、研究タスク10件中最大8件でAIを使います。薬理学や毒性学のような実験中心の分野では、10件中約3件です。
+- 低・中所得国の科学者は日常的な利用こそ少ないものの、使う人ほど節約できる時間が長く、AIの将来の影響にも前向きでした。
+
+**見えてきた課題**
+
+- 36%が、主なボトルネックが物理的な実験、検証、執筆といった後工程に移ったと答えました。
+- 37%が、検証されていない仮説が積み上がっていると答えました。
+- 50%が、節約した時間の4分の1超を出力の検証に使っています。
+- 49%が、質の低い論文が増えていると考えています。
+- 38%が、より安全でベンチマークのある課題へ誘導されていると感じており、よりリスクの高い研究に取り組む人は28%でした。
+
+科学者が優先すべきだとした項目は、より良いベンチマークと監査ツール、AI評価の実地訓練、査読制度の改革です。これらは、オープンデータ、計算資源の追加、検証への助成より上位でした。
+
+この記事で新しい製品、料金、提供時期は発表されていません。論文の全文と、関連する「AI & Economy ATLAS 2.0」の取り組みへのリンクが付いています。
