@@ -303,7 +303,8 @@
     "https://www.anthropic.com/news/physical-ai",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-    "https://www.anthropic.com/news/model-hardware-standard-arm"
+    "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1801,7 +1802,11 @@
     "https://openai.com/business/customer-stories/perfectted",
     "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/introducing-gpt-live-1-2",
-    "https://openai.com/index/market-beyond-your-means"
+    "https://openai.com/index/market-beyond-your-means",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/index/faster-inference-with-etched"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -2218,7 +2223,10 @@
     "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
     "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
     "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-    "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+    "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
