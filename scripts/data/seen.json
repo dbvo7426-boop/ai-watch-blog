@@ -304,7 +304,8 @@
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://www.anthropic.com/news/updating-claudes-constitution"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1806,7 +1807,10 @@
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "https://openai.com/business/customer-stories/qodo",
-    "https://openai.com/index/faster-inference-with-etched"
+    "https://openai.com/index/faster-inference-with-etched",
+    "https://openai.com/index/voyager",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/index/next-generation-game-development"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -1951,7 +1955,8 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
   ],
   "copilot": [
     "https://github.blog/changelog/2026-07-09-openais-gpt-5-6-sol-terra-and-luna-are-now-available-in-github-copilot",
@@ -2226,7 +2231,10 @@
     "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
     "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
     "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-    "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+    "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+    "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+    "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
