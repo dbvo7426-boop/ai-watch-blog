@@ -1,14 +1,32 @@
 ---
-title: "Issue timeline preview on by default and draft issue status"
-description: "<p>The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change "
+title: "Issueタイムラインのプレビューが既定で有効に、ドラフト状態も追加"
+description: "フォーカス型Issueタイムラインのプレビューが全プランのgithub.comで既定オンになり、Issueステータスにドラフトとリポジトリボードのマージステータス欄が加わりました。"
 pubDate: 2026-12-21
 category: copilot
 type: news
-tags: []
+tags: [GitHub Issues, Issueタイムライン, ドラフトIssue, リポジトリボード, パブリックプレビュー]
 source: https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/
-draft: true
+draft: false
+importance: low
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+GitHubは2026年12月21日、フォーカス型Issueタイムラインのパブリックプレビューを、github.comの全プランで既定で有効にしたと発表しました。以後1週間かけて全ユーザーに展開されます。あわせて、Issueステータスとリポジトリボードのパブリックプレビューも改善されました。
 
-一次情報: https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/
+## フォーカス型Issueタイムライン
+
+- コメントや主要な更新を最初により多く読み込み、他のIssueやプルリクエストからのメンションを見つけやすくなります。Issueの全履歴は「Activity」パネルに残ります。
+- 「Load more」ボタンの表示頻度は従来より約45%減りました。
+- Issueの移管、タイトル変更、ロック/ロック解除、ディスカッションへの変換、コメント削除がタイムラインに戻りました。
+- 「Mentioned in」ブロックに、そのIssueを参照するすべてのIssueとプルリクエストが並びます。
+- プロジェクトの変更、親/サブIssueの変更、マイルストーンの変更、Issueタイプやフィールドの変更、ピン留めの付け外しは、Activityパネルにのみ表示されます。現在の値はIssue上に引き続き表示されます。
+- 修正: 読み込み中のレイアウト・描画の問題、コメントを非表示にした直後にページ更新なしで「Unhide」できること、Activityパネルのコメントがタイムラインのヘッダー表示と揃うこと。
+
+無効にするには、Issue会話上部のメニューから「Turn off Issue timeline preview」を選ぶか、Feature previewで「New issue timeline」をオフにします。
+
+## ドラフト状態とリポジトリボード
+
+- 整備中のIssueをドラフトにして、着手可能でないことを示せます。エージェントがドラフトIssueを作成し、作業開始前に確認することもできます。リポジトリボードでは「Draft」列は既定で折りたたまれます。
+- 新しいマージステータス欄で、マージコンフリクト、承認待ち、マージ可能といったプルリクエストの状態をボード上に表示できます。新規のリポジトリ保存ビューでは既定で表示され、Fieldsメニューで切り替えられます。
+- Priorityなどのフィールドでボードの項目を並べ替えられ、値のない項目のスイムレーンは下に表示され、他のIssueにブロックされているカードにはブロック表示が付きます。
+
+フィードバックは、Issueタイムラインおよび、Issueステータスとリポジトリボードそれぞれのコミュニティディスカッションで受け付けています。

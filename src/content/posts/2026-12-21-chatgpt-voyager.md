@@ -1,14 +1,25 @@
 ---
-title: "Introducing OpenAI Voyager"
-description: "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to"
+title: "OpenAIが「Voyager」を開始 最新モデルGPT-Adaを限られたパートナーに提供"
+description: "Voyagerは少数の企業・研究機関にGPT-AdaをCodex、API、パートナー基盤で提供するプログラム。OpenAIはチップ設計、カーネル最適化、ロボット、予測などの成果を報告した。"
 pubDate: 2026-12-21
 category: chatgpt
 type: news
-tags: []
+tags: [OpenAI, Voyager, GPT-Ada, Codex, ロボット, チップ設計]
 source: https://openai.com/index/voyager
-draft: true
+draft: false
+importance: high
 ---
 
-<!-- watch.mjs が自動検知したスタブ記事です。generate.mjs 実行後、または手動で本文を追記してください。 -->
+OpenAIは、企業や研究機関に次世代のAI能力を提供するプログラム「OpenAI Voyager」を発表しました。最初は少数のパートナーから始まります。第1弾のモデルがGPT-Adaで、Codex、OpenAI API、パートナーのプラットフォームから使えるようになる予定です。OpenAIは、これらの能力の多くを一般提供のモデルにも広げる計画だとしています。料金、パートナー名、一般提供の時期は明らかにされていません。
 
-一次情報: https://openai.com/index/voyager
+**OpenAIが報告した成果**
+
+- **チップ設計**: 仕様書だけを渡し、チップ面積の上限内で64ビットのアウトオブオーダーRISC-V CPUコア(RV64GC)をゼロから設計させました。推論の強度を最大にした場合、設計の90%が3つの基準をすべて満たし、合格した設計の推定スループットは基準コアの平均5.0倍でした。GPT-6.3 Astraは2.1倍、GPT-6.2 Astraは1.6倍です。SemiAnalysisのGDPxベンチマークのチップ設計部分では、persistentモードで37.1点となり、Claude Fable 5.2の15.6点を上回りました。
+- **カーネル最適化**: GPT-Adaを使ったエージェントのチームが、CodexでのGPT-6.3 Astraのスループットを、同程度のレイテンシで30%超引き上げました。Kimi K3.1-Proでは、SemiAnalysisが検証したベンチマークから、同じトラフィックを処理するハードウェア費用を、1億ドルから最小2,800万ドルまで減らせる可能性があるとしています(目標の生成速度による)。
+- **ロボット**: 社内の50タスクのベンチマークで、シミュレーションでも実機でも従来のOpenAIモデルを上回りました。デモでは、ロボットがピアノの59音のうち12音を外していた状態から、20分足らずで59音すべてを弾けるようになりました。
+- **工学設計**: マツダとの取り組みでは、Voyagerの候補モデルがCX-5のシミュレーション上の空気抵抗を9.3%減らす設計を見つけました。DiodeのPCB Gymの最難関の問題では、GPT-Adaが過去最高のスコアで、他社の最先端モデルの2倍超でした。
+- **予測**: ForecastBenchの824問によるバックテストで、候補モデルの予測誤差は、予測市場とコミュニティの合意より14.5%小さくなりました。
+- **ソフトウェア開発**: OpenAIのエンジニア1人が、常時約70のGPT-Adaエージェントで2日かけ、安全なRustだけでJavaScriptエンジン(jillclimb)を作りました。選んだ99,162件のテストで合格率98%超となり、指示文は178メッセージ・計4,157語、生成されたコードとテストは37万5,000行超でした。
+- **ゲーム・アニメーション**: CRITTERZのチームと組み、GPT-Adaが「CRITTERZ Island」をUnreal Engineで遊べるゲームにしました。キャラクター、アニメーション、環境、ゲームの仕組みはモデルが作り、音楽だけは別です。
+
+**安全性**: OpenAIによると、GPT-Adaは第三者の評価を含む安全性、セキュリティ、アラインメントの試験を一通り受けています。Preparedness Frameworkでは、GPT-6.3 Astraと同様に、サイバーセキュリティで「Critical」、生物・化学とAI自己改善で「High」の基準に該当します。アクセスは用途ごとに許可し、詳細はシステムカードにあります。なお、ここに挙げた数値の多くはOpenAI自身の社内評価と一部の第三者ベンチマークによるものです。
