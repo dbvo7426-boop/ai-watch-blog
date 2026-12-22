@@ -305,7 +305,8 @@
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://www.anthropic.com/news/model-hardware-standard-arm",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "https://www.anthropic.com/news/updating-claudes-constitution"
+    "https://www.anthropic.com/news/updating-claudes-constitution",
+    "https://www.anthropic.com/news/piloting-a-speed-limit"
   ],
   "chatgpt": [
     "https://openai.com/index/deutsche-telekom",
@@ -1810,7 +1811,10 @@
     "https://openai.com/index/faster-inference-with-etched",
     "https://openai.com/index/voyager",
     "https://openai.com/index/gpt-ada-physics",
-    "https://openai.com/index/next-generation-game-development"
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
   ],
   "gemini": [
     "https://blog.google/innovation-and-ai/products/gemini-app/how-to-make-gemini-study-notebooks/",
@@ -2234,7 +2238,9 @@
     "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
     "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
     "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-    "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+    "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+    "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+    "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
   ],
   "stablediffusion": [
     "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models",
