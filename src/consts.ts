@@ -47,7 +47,7 @@ export const CATEGORIES: Record<
   lovable: { label: 'Lovable', color: '#FF5470', genre: 'coding', domain: 'lovable.dev' },
   luma: { label: 'Luma', color: '#7E22CE', genre: 'video', domain: 'lumalabs.ai' },
   manus: { label: 'Manus', color: '#DC2626', genre: 'agent', domain: 'manus.im' },
-  llama: { label: 'Meta AI', color: '#0668E1', genre: 'chat', domain: 'llama.com' },
+  llama: { label: 'Meta AI (Muse)', color: '#0668E1', genre: 'chat', domain: 'llama.com' },
   mscopilot: { label: 'Microsoft Copilot', color: '#5C2D91', genre: 'chat', domain: 'copilot.microsoft.com' },
   midjourney: { label: 'Midjourney', color: '#8B5CF6', genre: 'image', domain: 'midjourney.com' },
   minimax: { label: 'MiniMax', color: '#E11D48', genre: 'video', domain: 'minimax.io' },
