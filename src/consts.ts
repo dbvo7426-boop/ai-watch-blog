@@ -12,7 +12,7 @@ export const CATEGORIES: Record<
   string,
   { label: string; color: string; genre?: string; domain?: string; archived?: boolean }
 > = {
-  adept: { label: 'Adept', color: '#14B8A6', genre: 'agent', domain: 'adept.ai' },
+  adept: { label: 'Adept', color: '#14B8A6', genre: 'agent', domain: 'adept.ai', archived: true },
   ai21: { label: 'AI21 Labs', color: '#E11D48', genre: 'chat', domain: 'ai21.com' },
   amazonnova: { label: 'Amazon Nova', color: '#FF9900', genre: 'chat', domain: 'aws.amazon.com' },
   antigravity: { label: 'Antigravity', color: '#34A853', genre: 'coding', domain: 'antigravity.google' },
