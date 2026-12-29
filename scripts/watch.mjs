@@ -53,6 +53,12 @@ const SOURCES = [
     kind: 'rss',
     url: 'https://stability.ai/news-updates/rss.xml',
   },
+  {
+    category: 'suno',
+    label: 'Suno',
+    kind: 'rss',
+    url: 'https://suno.com/blog/rss.xml',
+  },
 ];
 
 function decodeEntities(str) {
